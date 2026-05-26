@@ -314,7 +314,7 @@ ApplicationWindow {
 
     ConfigurationGroup {
         id: config
-        path: "/apps/harbour-dashboard"
+        path: "/apps/moe.smoothie.dashboard"
         property string lastMaintenance: "2000-01-01"
         property int currentCoverIndex: 0
     }

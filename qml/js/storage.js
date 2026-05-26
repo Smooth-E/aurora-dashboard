@@ -13,7 +13,7 @@ function defaultFor(arg, val) { return typeof arg !== 'undefined' ? arg : val; }
 var initialized = false
 
 function getDatabase() {
-    var db = LS.LocalStorage.openDatabaseSync("harbour-dashboard", "2.0", "Dashboard Offline Cache", 1000000);
+    var db = LS.LocalStorage.openDatabaseSync("moe.smoothie.dashboard", "2.0", "Dashboard Offline Cache", 1000000);
 
     if (!initialized) {
         initialized = true;

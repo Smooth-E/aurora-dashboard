@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "*ts": "xml",
+        "*.changes": "shellscript",
+        "*.spec": "shellscript",
+        "*.desktop": "shellscript",
+        "*.pro": "shellscript"
+    }    
+}

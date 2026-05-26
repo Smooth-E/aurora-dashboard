@@ -13,7 +13,7 @@ CoverBackground {
 
     ConfigurationGroup {
         id: config
-        path: "/apps/harbour-dashboard"
+        path: "/apps/moe.smoothie.dashboard"
         property int currentCoverIndex: 0
     }
 

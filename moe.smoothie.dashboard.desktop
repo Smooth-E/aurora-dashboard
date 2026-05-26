@@ -1,0 +1,17 @@
+# This file is part of harbour-dashboard
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: 2019-2022 Mirian Margiani
+# SPDX-FileCopyrightText: 2026 Smooth-E
+
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=moe.smoothie.dashboard
+Exec=moe.smoothie.dashboard
+Name=Dashboard
+Name[ru]=Дэшборд
+
+[X-Application]
+Permissions=Internet
+OrganizationName=moe.smoothie
+ApplicationName=dashboard

@@ -23,7 +23,7 @@ A.AboutPageBase {
     id: page
 
     appName: app.appName
-    appIcon: Qt.resolvedUrl("../images/%1.png".arg(Qt.application.name))
+    appIcon: Qt.resolvedUrl("../images/moe.smoothie.dashboard.png")
     appVersion: APP_VERSION
     appRelease: APP_RELEASE
 

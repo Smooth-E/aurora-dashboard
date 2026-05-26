@@ -1,6 +1,7 @@
 # This file is part of Dashboard for SailfishOS.
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: 2018-2022  Mirian Margiani
+# SPDX-FileCopyrightText: 2026  Smooth-E
 
 *~
 *.~*
@@ -15,8 +16,6 @@ libs/opal-docs
 build*
 *.pro.user
 reverse
-rpm/*.spec
-rpm/*.spec.*
 raw/strings/*.clean
 raw/strings/strings
 
@@ -24,3 +23,7 @@ test-data/
 test-py/data*
 __pycache__
 dist/packages
+
+build/
+vendor/
+*:Zone.Identifier
