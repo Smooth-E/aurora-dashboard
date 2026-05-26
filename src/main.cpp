@@ -12,7 +12,7 @@
 
 int main(int argc, char *argv[])
 {
-    if (qputenv("PYTHONHOME", QString("/usr/share/moe.smoothie.expenditure/").toUtf8().constData())) {
+    if (qputenv("PYTHONHOME", QString("/usr/share/moe.smoothie.dashboard/").toUtf8().constData())) {
         qDebug() << "Successfully set python home";
     } else {
         qDebug() << "Failed to set python home";
@@ -27,6 +27,10 @@ int main(int argc, char *argv[])
     view->rootContext()->setContextProperty("APP_RELEASE", QString(APP_RELEASE));
 
     view->engine()->addImportPath(Aurora::Application::pathTo("qml/modules").toString());
+
+    // Vendored pyotherside
+    view->engine()->addImportPath(Aurora::Application::pathTo("lib/qt5/qml").toString());
+    
     view->setSource(Aurora::Application::pathToMainQml());
     view->show();
 
