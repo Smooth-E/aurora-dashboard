@@ -4,18 +4,18 @@
 Name:       moe.smoothie.dashboard
 
 # >> macros
-# << macros
 %define __provides_exclude_from ^%{_datadir}/.*$
 %define __requires_exclude (libpython3*|libpyside2*|libcrypt.*|libffi.*|python3dist|lib.*)
 
 %define _buildhost Aurora Build Engine
+# << macros
 
 Summary:    Прогнозы, мониторинг и другие гаджеты у вас под рукой!
 Version:    0.3.0
 Release:    1
 Group:      Applications/Internet
 License:    GPL-3.0-or-later
-URL:        https://github.com/Smooth-E/aurora-dashboard
+URL:        https://github.com/salty-smoothie/aurora-dashboard
 Source0:    %{name}-%{version}.tar.bz2
 
 Requires:   sailfishsilica-qt5 >= 0.10.9
@@ -27,7 +27,8 @@ BuildRequires:  pkgconfig(Qt5Quick)
 BuildRequires:  desktop-file-utils
 
 %description
-Приложение Дэшборд дает вам быстрый доступ к самой важной информации. Добавляйте тайлы с прогнозом погоды, прогнозом пыльцы, мировыми часами, графиками бирж и системными мониторами.
+Приложение Дэшборд дает вам быстрый доступ к самой важной информации.
+Добавляйте тайлы с прогнозом погоды, прогнозом пыльцы, мировыми часами, графиками бирж и системными мониторами.
 
 %prep
 %setup -q -n %{name}-%{version}
